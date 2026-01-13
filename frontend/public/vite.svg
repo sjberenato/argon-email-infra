@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="argon-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#14b8a6"/>
+      <stop offset="100%" style="stop-color:#0d9488"/>
+    </linearGradient>
+  </defs>
+  <path d="M16 2L3 28h26L16 2z" fill="url(#argon-grad)"/>
+  <path d="M16 8L8 24h16L16 8z" fill="#0b1121"/>
+</svg>
+
